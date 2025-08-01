@@ -2,6 +2,7 @@
   "name": "baby-perspective-app",
   "version": "1.0.0",
   "description": "娃的视角 - 让娃来记录今天的精彩",
+  "homepage": "https://herlsHu.github.io/veiw",
   "main": "index.js",
   "scripts": {
     "dev": "vite",
