@@ -2,6 +2,11 @@
 
 基于设计文档《娃的视角_mvp_详细设计.md》实现的现代化前端应用。
 
+## 🌐 在线访问
+
+- **GitHub Pages**: https://herlsHu.github.io/veiw/
+- **GitHub 仓库**: https://github.com/herlsHu/veiw
+
 ## 🎯 项目概述
 
 《娃的视角》是一个创新的儿童陪伴应用，让娃包化身"随身小摄影师"，以第一人称记录环境，为用户提供拟人化陪伴与惊喜。
@@ -175,6 +180,13 @@ npm run preview
 - 最大宽度限制 (max-w-md)
 - 触摸友好的交互
 - 适配不同屏幕尺寸
+
+## 🚀 部署状态
+
+- ✅ 代码已推送到 GitHub
+- ✅ GitHub Actions 工作流已配置
+- ✅ 自动部署到 GitHub Pages
+- 🌐 访问地址: https://herlsHu.github.io/veiw/
 
 ## 🔮 未来规划
 
