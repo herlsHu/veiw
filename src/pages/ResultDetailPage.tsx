@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useNavigate, useLocation, useParams } from 'react-router-dom'
-import { ArrowLeft, Share2, Download, Heart, MessageCircle, Edit3 } from 'lucide-react'
+import { ArrowLeft, Share2, Download, Heart, MessageCircle } from 'lucide-react'
 
 interface LocationState {
   photos: number
@@ -12,7 +12,7 @@ interface LocationState {
 const ResultDetailPage = () => {
   const navigate = useNavigate()
   const location = useLocation()
-  const { id } = useParams()
+  const { id: _id } = useParams()
   const state = location.state as LocationState
 
   const [isLiked, setIsLiked] = useState(false)

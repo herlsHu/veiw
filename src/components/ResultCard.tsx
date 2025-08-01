@@ -1,4 +1,4 @@
-import { Camera, MessageCircle, ArrowRight } from 'lucide-react'
+import { Camera, ArrowRight } from 'lucide-react'
 
 interface ResultCardProps {
   title: string

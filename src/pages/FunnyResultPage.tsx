@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ArrowLeft, Share2, Heart, MessageCircle, Download, Edit3 } from 'lucide-react'
+import { ArrowLeft, Share2, Heart, MessageCircle, Download } from 'lucide-react'
 
 const FunnyResultPage = () => {
   const navigate = useNavigate()
   const [isLiked, setIsLiked] = useState(false)
   const [likeCount, setLikeCount] = useState(28)
-  const [comment, setComment] = useState('哇，这个角度拍得真不错！我看到了什么有趣的东西呢～')
+  const [comment] = useState('哇，这个角度拍得真不错！我看到了什么有趣的东西呢～')
 
   const handleLike = () => {
     setIsLiked(!isLiked)

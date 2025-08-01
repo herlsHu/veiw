@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useNavigate, useLocation } from 'react-router-dom'
-import { ArrowLeft, Camera, StopCircle, Sparkles } from 'lucide-react'
+import { ArrowLeft, Camera, StopCircle } from 'lucide-react'
 
 interface LocationState {
   duration: number

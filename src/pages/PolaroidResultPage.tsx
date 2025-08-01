@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { ArrowLeft, Share2, Heart, MessageCircle, Download, Edit3 } from 'lucide-react'
+import { ArrowLeft, Share2, Heart, MessageCircle, Download } from 'lucide-react'
 
 const PolaroidResultPage = () => {
   const navigate = useNavigate()
   const [isLiked, setIsLiked] = useState(false)
   const [likeCount, setLikeCount] = useState(35)
-  const [comment, setComment] = useState('哇！这是什么惊喜呢？拍立得的效果真神奇～')
+  const [comment] = useState('哇！这是什么惊喜呢？拍立得的效果真神奇～')
 
   const handleLike = () => {
     setIsLiked(!isLiked)
